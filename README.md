@@ -82,6 +82,10 @@ Boîte de dialogue :
 
 ![Dialogue en français](captures/dialogue.png)
 
+Scène avec portraits, sur Steam Deck :
+
+![Scène de dialogue en français avec portraits](captures/scene-dialogue.png)
+
 ## Crédits
 
 - Jeu : son auteur, voir le [wiki du jeu](https://w.atwiki.jp/dbz_rpg/).
