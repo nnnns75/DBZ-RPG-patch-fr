@@ -5,24 +5,24 @@ d'après le patch anglais v12 et son correctif v13. Patch FR **by nnnns75**.
 
 Traduction gratuite : **ne pas vendre** (condition posée par l'auteur du jeu).
 
-## État : version 0.2, traduction en cours
+## État : version 0.9
 
 | Élément | État |
 |---|---|
-| Boîtes de dialogue | 4 388 sur environ 6 450 (≈ 68 %) |
-| Termes des menus, messages de combat | traduits |
-| Choix de réponse | à faire |
-| Noms et descriptions (objets, techniques, personnages) | à faire |
-| Textes écrits dans les scripts, images contenant du texte | à faire |
+| Dialogues | traduits (sauf trois répliques chantées) |
+| Choix de réponse, noms et descriptions | traduits |
+| Menus et textes des scripts | traduits |
+| Images contenant du texte | non traduites |
+| Quelques noms restés en japonais dans le patch anglais | non traduits |
 | Relecture | à faire |
 
-Ce qui n'est pas traduit reste en anglais (quelques passages en japonais).
-**La version n'a pas encore été vérifiée en jeu** (affichage des accents, découpe des lignes).
+**La version n'a pas encore été testée en jeu** (affichage des accents, découpe des lignes,
+largeur des menus). Les retours sont les bienvenus.
 
 ## Ce qu'il faut
 
 - Le jeu japonais **Ver1.072**, à télécharger sur le [wiki du jeu](https://w.atwiki.jp/dbz_rpg/) (copie propre, non patchée).
-- L'archive du patch `DBZ_RPG_FR_v0.2.zip`. Elle n'est **pas** dans ce dépôt, qui ne contient aucun fichier du jeu.
+- L'archive du patch `DBZ_RPG_FR_v0.9.zip`. Elle n'est **pas** dans ce dépôt, qui ne contient aucun fichier du jeu.
 
 Le patch FR contient déjà les données du patch anglais : inutile d'installer celui-ci avant.
 
@@ -33,8 +33,8 @@ Le patch FR contient déjà les données du patch anglais : inutile d'installer 
 ```bash
 mkdir -p ~/Games/dbzrpg && cd ~/Games/dbzrpg
 unzip ~/Downloads/DragonBallZ_RPG_Ver1.072.zip
-unzip ~/Downloads/DBZ_RPG_FR_v0.2.zip
-bash DBZ_RPG_FR_v0.2/installer.sh "$PWD/DragonBallZ_RPG_Ver1.072"
+unzip ~/Downloads/DBZ_RPG_FR_v0.9.zip
+bash DBZ_RPG_FR_v0.9/installer.sh "$PWD/DragonBallZ_RPG_Ver1.072"
 ```
 
 Lancez ensuite `Game.exe` avec Proton (ajout du jeu « non Steam ») ou avec Lutris/Wine.
@@ -42,7 +42,7 @@ Lancez ensuite `Game.exe` avec Proton (ajout du jeu « non Steam ») ou avec Lut
 ### Windows
 
 1. Décompressez le jeu dans un chemin court, par exemple `C:\DBZ`.
-2. Placez le dossier `DBZ_RPG_FR_v0.2` **dans** le dossier du jeu, à côté de `Game.exe`.
+2. Placez le dossier `DBZ_RPG_FR_v0.9` **dans** le dossier du jeu, à côté de `Game.exe`.
 3. Lancez `INSTALLER.bat`, puis `Game.exe`.
 
 ### Police obligatoire
